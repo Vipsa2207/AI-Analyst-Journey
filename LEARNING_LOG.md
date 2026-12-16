@@ -1,0 +1,25 @@
+# Learning Log – Vipsa Patel
+
+## Day 1 – Wed 16 Dec 2026
+
+**What I learned:** SQLBolt lessons 1–3 (SELECT, WHERE). Solved 3 LeetCode SQL 50 problems without AI.
+
+**Where I'm lacking:** Solving these three Leetcode problems made me realize just how much practice one needs to do. While solving these questions , I understood what I needed to find but I didn't understand which operators I needed to apply at which place, I got confused, but then solving it made sense. But I still have a long way to go, so ALL THE BEST TO ME! 
+
+**retail.db first look:**
+- Unique customers: 5942
+- Rows with no customer ID: 243007
+- Cancelled invoice rows: 19494
+- Top country: United Kingdom
+
+**Column notes:**
+- invoice: the order (bill) number. One order can have many rows, one per product. If it starts with "C", the order was cancelled.
+- stock_code: the product's code. Usually 5 digits; some have a letter at the end (e.g. 79323P).
+- description: the product's name, e.g. "WHITE CHERRY LIGHTS". Some rows may be blank.
+- quantity: how many units were bought in that row. Negative numbers usually mean a return or cancellation.
+- invoice_date: the date and time of the order (Dec 2009 – Dec 2011).
+- price: price of ONE unit, in pounds (£). Revenue for a row = quantity × price.
+- customer_id: the customer's number. Some rows are empty (NULL), so we don't know who bought them.
+- country: where the customer lives. Most are from the United Kingdom.
+
+**Tomorrow:** SQL 50 problems 4–6, then joins.
