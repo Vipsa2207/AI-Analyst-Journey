@@ -22,4 +22,14 @@
 - customer_id: the customer's number. Some rows are empty (NULL), so we don't know who bought them.
 - country: where the customer lives. Most are from the United Kingdom.
 
-**Tomorrow:** SQL 50 problems 4–6, then joins.
+## Day 2 – Thu 17 Dec 2026
+
+**What I learned:** SQLBolt lessons 4–6 (DISTINCT, ORDER BY, LIMIT, JOINs). LeetCode SQL 50: now 6/50, including my first JOIN problem (LEFT JOIN keeps rows even when there's no match).
+
+**What was hard:** The confusion still remains , that which operator to use in which query, and today was choosing between JOIN and LEFT JOIN
+
+**Built:** customers table in retail.db – one row per customer (5,942 rows), with country, first purchase date and total orders. Saved the SQL as sql/01_create_customers.sql in Retail-Business-Health.
+
+**Other:** 1Rivet HR replied – current batch full, added to their database for future openings. Thanked Sangam sir.
+
+**Tomorrow:** SQL 50 problems 7–9, CTEs (WITH).
